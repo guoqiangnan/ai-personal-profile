@@ -1,0 +1,24 @@
+README.md
+  aded7002e9fe1c28 22,48,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "bc97ff0256376db2c638e544a8665206488e7409",
+  "prompts": {
+    "aded7002e9fe1c28": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "33133856-0e1d-4de0-8bdf-135a53a77b80",
+        "model": "deepseek/deepseek-flash"
+      },
+      "human_author": "guoqiangnan <363544292+guoqiangnan@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 2,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "messages_url": "https://ai.cviauto.cn/ai/transit/cas/b6d4c8c4cc34d6db3106b6222e374223db028aa9f1480c910ed34953bd20c2af"
+    }
+  }
+}
